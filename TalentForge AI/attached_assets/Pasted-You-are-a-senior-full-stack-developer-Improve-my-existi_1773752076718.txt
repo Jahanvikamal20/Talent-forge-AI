@@ -1,0 +1,148 @@
+You are a senior full-stack developer. Improve my existing project "TalentForge AI".
+
+Focus ONLY on these core features and make them fully functional:
+
+1. AI Resume Analyzer
+2. Resume vs Job Description Match
+3. AI Mock Interview
+4. Voice Mock Interview
+
+Do not add unnecessary features. Keep the implementation efficient.
+
+---
+
+TECH STACK
+
+Frontend: Next.js + Tailwind CSS
+Backend: Node.js + Express
+Database: MongoDB
+AI: OpenAI API
+
+---
+
+FEATURE 1: AI RESUME ANALYZER
+
+* Allow upload of PDF, DOC, DOCX, TXT files
+* Extract text from resume
+* Send to OpenAI
+* Return:
+
+ATS Score (0–100)
+Detected Skills
+Missing Keywords
+Improvement Suggestions
+
+Display result in clean cards.
+
+---
+
+FEATURE 2: RESUME VS JOB MATCH
+
+* Allow user to paste job description
+* Compare resume + job description using AI
+
+Return:
+
+Match Score (%)
+Missing Skills (bullet list)
+Improvement Suggestions (short)
+
+---
+
+FEATURE 3: AI MOCK INTERVIEW
+
+* User selects job role (Frontend, Backend, etc.)
+
+Flow:
+
+* Generate questions using AI
+* Ask ONE question at a time
+* Wait for user answer
+* Evaluate answer
+
+IMPORTANT:
+Keep evaluation SHORT.
+
+Format:
+
+Score: X/10
+Good: one short sentence
+Improve: one short sentence
+
+DO NOT generate long paragraphs.
+
+---
+
+FEATURE 4: VOICE MOCK INTERVIEW
+
+* Add "Listen to Question" button
+
+* Use Speech Synthesis API to read question aloud
+
+* Add "Answer with Voice" button
+
+* Use Web Speech Recognition API
+
+* Convert speech to text
+
+* Send answer for evaluation
+
+Ensure it works in browser.
+
+---
+
+UI IMPROVEMENT
+
+Redesign UI to modern SaaS style:
+
+* Clean layout
+* Card-based dashboard
+* Smooth transitions
+* Minimal design
+
+---
+
+NEW COLOR PALETTE
+
+Use this professional color scheme:
+
+Primary: #6366F1 (Indigo)
+Secondary: #8B5CF6 (Purple)
+Accent: #22C55E (Green)
+Background: #0F172A (Dark blue)
+Surface: #1E293B
+Text Primary: #F8FAFC
+Text Secondary: #94A3B8
+
+Buttons:
+
+* Gradient (Indigo → Purple)
+* Rounded corners
+* Soft shadows
+
+---
+
+DASHBOARD
+
+Add sections:
+
+* Resume Upload
+* ATS Score Card
+* Job Match Result
+* Start Interview Button
+* Interview Feedback
+
+---
+
+FINAL RESULT
+
+The app should be a clean, modern, working AI platform with:
+
+✔ Resume Analyzer
+✔ Job Match Score
+✔ Mock Interview
+✔ Voice Interview
+
+Everything must be functional and connected.
+
+Keep code optimized and avoid unnecessary complexity.

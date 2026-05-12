@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* TalentForge AI — Dark Professional Palette */
+  --background: 222 47% 11%;       /* #0F172A */
+  --foreground: 210 40% 98%;       /* #F8FAFC */
+
+  --card: 215 32% 17%;             /* #1E293B */
+  --card-foreground: 210 40% 98%;
+
+  --popover: 215 32% 17%;
+  --popover-foreground: 210 40% 98%;
+
+  /* Primary: Indigo #6366F1 */
+  --primary: 239 84% 67%;
+  --primary-foreground: 0 0% 100%;
+
+  /* Secondary: Purple #8B5CF6 */
+  --secondary: 263 90% 66%;
+  --secondary-foreground: 0 0% 100%;
+
+  /* Muted: dark surface */
+  --muted: 215 25% 22%;
+  --muted-foreground: 215 20% 65%;  /* #94A3B8 */
+
+  /* Accent: Green #22C55E */
+  --accent: 142 71% 45%;
+  --accent-foreground: 0 0% 100%;
+
+  --destructive: 0 78% 62%;
+  --destructive-foreground: 0 0% 100%;
+
+  --border: 215 25% 23%;
+  --input: 215 25% 23%;
+  --ring: 239 84% 67%;
+
+  --radius: 0.75rem;
+
+  --chart-1: 239 84% 67%;
+  --chart-2: 263 90% 66%;
+  --chart-3: 142 71% 45%;
+  --chart-4: 28 80% 62%;
+  --chart-5: 340 72% 58%;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    @apply font-bold tracking-tight text-foreground;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .glass-card {
+    background: rgba(30, 41, 59, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(99, 102, 241, 0.15);
+  }
+
+  .gradient-btn {
+    background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%);
+  }
+
+  .gradient-text {
+    @apply text-transparent bg-clip-text;
+    background-image: linear-gradient(135deg, #6366F1, #8B5CF6);
+  }
+
+  .surface {
+    background-color: hsl(var(--card));
+    border: 1px solid hsl(var(--border));
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(215 25% 30%);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(239 84% 67% / 0.5);
+}

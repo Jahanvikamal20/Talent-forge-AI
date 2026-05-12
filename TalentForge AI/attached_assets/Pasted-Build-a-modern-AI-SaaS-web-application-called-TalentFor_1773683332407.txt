@@ -1,0 +1,209 @@
+Build a modern AI SaaS web application called **TalentForge AI** (AI Resume Builder + Mock Interview Platform).
+
+TECH STACK:
+Frontend: Next.js + Tailwind CSS + Shadcn UI + Framer Motion
+Backend: Node.js + Express
+Database: MongoDB
+AI Integration: OpenAI API
+
+The website must have a **modern SaaS UI**, responsive design, smooth animations and professional look similar to Stripe / Notion style.
+
+---
+
+FEATURES REQUIRED
+
+1. LANDING PAGE (Modern & Interactive)
+
+Hero Section:
+Headline: Ace Your Job Interviews with AI
+Subtext: Upload your resume, get ATS score and practice AI mock interviews based on your target job role.
+
+Buttons:
+Start Free
+Try Demo
+
+Sections:
+• How It Works
+• Features
+• Testimonials
+• Statistics
+• CTA section
+
+How It Works:
+Step 1: Upload Resume
+Step 2: Get ATS Score
+Step 3: Practice Mock Interview
+Step 4: Improve and Get Job Ready
+
+---
+
+2. AUTHENTICATION
+
+Implement authentication system:
+• Signup
+• Login
+• Logout
+• JWT authentication
+• User profile
+
+---
+
+3. DASHBOARD
+
+Dashboard must show:
+
+Cards:
+• ATS Score
+• Number of mock interviews completed
+• Resume improvement tips
+
+Buttons:
+• Upload Resume
+• Start Mock Interview
+
+Sections:
+• Resume Performance History (chart)
+• Interview History
+
+---
+
+4. RESUME UPLOAD
+
+Users must be able to upload resume files.
+
+Supported file types:
+PDF
+DOC
+DOCX
+TXT
+
+Process:
+• Upload file
+• Extract text from resume
+• Send resume text to OpenAI
+• Generate ATS score
+• Provide improvement suggestions
+
+---
+
+5. ATS RESUME ANALYZER
+
+AI must analyze resume and provide:
+
+• ATS Score out of 100
+• Keyword analysis
+• Missing skills
+• Suggestions to improve resume
+
+---
+
+6. JOB ROLE BASED MOCK INTERVIEW
+
+User selects a job role:
+
+Examples:
+Frontend Developer
+Backend Developer
+Data Analyst
+Cybersecurity Analyst
+Software Engineer
+
+AI should:
+• Ask interview questions one by one
+• Evaluate user answers
+• Give feedback
+• Provide score
+
+---
+
+7. AI INTERVIEW SYSTEM
+
+Flow:
+
+Select Job Role
+↓
+AI generates questions
+↓
+User types answer
+↓
+AI evaluates answer
+↓
+AI gives feedback
+
+Use OpenAI API to generate questions and evaluation.
+
+---
+
+8. AI CHATBOT (Support Chat)
+
+Add a floating chatbot button on bottom right.
+
+Message example:
+Hi 👋
+How can I help you today?
+
+The chatbot should answer questions about:
+• Resume tips
+• Interview preparation
+• Website usage
+
+---
+
+9. PAGES REQUIRED
+
+Create these pages:
+
+Home
+Features
+Dashboard
+Mock Interview
+Resume Analyzer
+Pricing
+Contact
+
+---
+
+10. UI REQUIREMENTS
+
+Design should be modern and professional:
+
+• Glassmorphism cards
+• Smooth animations
+• Gradient buttons
+• Interactive dashboard
+• Charts for resume score history
+
+Use Tailwind CSS + Shadcn components.
+
+---
+
+11. ADDITIONAL FEATURES
+
+• Resume improvement suggestions
+• Interview feedback score
+• Resume history tracking
+• Mobile responsive design
+
+---
+
+12. PROJECT STRUCTURE
+
+Frontend folder
+Backend folder
+Uploads folder for resume files
+API routes for AI features
+
+---
+
+13. DEPLOYMENT READY
+
+Make project deployment ready for:
+Frontend: Vercel
+Backend: Render or Railway
+
+Include environment variables for OpenAI API key.
+
+---
+
+The final project should be a **fully functional AI SaaS platform**, not a basic UI mockup.
+All major features must be working.

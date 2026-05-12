@@ -1,0 +1,192 @@
+Project Title
+
+AI-Powered Resume Analysis and Interview Preparation Platform
+
+🧠 Prompt (COPY–PASTE READY)
+
+Design and develop a full-stack, real-world, interactive web application named “AI-Powered Resume Analysis and Interview Preparation Platform” that helps students and job seekers improve their employability using Artificial Intelligence.
+
+The system should simulate a real product-level website, not a basic demo, and must include proper UI, user flow, dashboards, and intelligent feedback mechanisms.
+
+🎯 Core Objectives
+
+Help users create ATS-friendly resumes
+
+Analyze resumes using AI-based logic
+
+Provide interactive mock interviews
+
+Track user progress via dashboards
+
+Offer a real placement-oriented solution
+
+👤 User Roles
+
+User (Student / Job Seeker)
+
+Admin (Optional – for future scope)
+
+🧩 Functional Features (VERY IMPORTANT)
+🔐 1. Authentication Module
+
+User Registration
+
+User Login
+
+Secure session handling
+
+Logout functionality
+
+🏠 2. Interactive Dashboard
+
+Welcome section with user profile
+
+Resume analysis summary
+
+Last ATS score
+
+Quick action cards:
+
+Upload Resume
+
+View Analysis
+
+Start Mock Interview
+
+Clean SaaS-style UI (cards, grids)
+
+📄 3. Resume Upload & Parsing
+
+Upload resume in PDF format
+
+Extract text from resume
+
+Validate resume content
+
+Show loading animation during processing
+
+🤖 4. AI-Based Resume Analyzer
+
+Analyze resume content using AI logic
+
+Calculate ATS Score (0–100)
+
+Identify:
+
+Missing skills
+
+Weak project descriptions
+
+Formatting issues
+
+Provide actionable suggestions
+
+Role-based analysis (Frontend / Backend / Full Stack)
+
+📊 5. Resume Analysis Result Page
+
+ATS score shown using progress bar
+
+Strengths section
+
+Improvement suggestions section
+
+Missing keywords list
+
+Button to re-upload improved resume
+
+💬 6. AI Mock Interview Module (Interactive)
+
+Chat-style interview interface
+
+AI asks HR + technical questions
+
+User answers in real time
+
+AI provides instant feedback:
+
+Communication quality
+
+Content relevance
+
+Confidence score
+
+Final interview score
+
+📈 7. Performance Tracking
+
+Resume score history
+
+Interview performance history
+
+Weak areas highlighted
+
+Improvement trends over time
+
+🎨 8. Modern UI / UX
+
+Fully responsive design
+
+Clean and minimal layout
+
+Navigation bar & page routing
+
+No alerts — proper pages and components
+
+Professional SaaS-style look
+
+🛠 Technology Stack
+
+Frontend: React.js + Tailwind CSS
+
+Backend: Node.js + Express.js
+
+Database: MongoDB
+
+AI Integration: OpenAI / Gemini API (or simulated AI logic)
+
+Authentication: JWT / Session based
+
+Tools: VS Code, Thunder Client, GitHub
+
+🔄 System Workflow
+
+User registers and logs in
+
+User uploads resume
+
+Resume text is parsed
+
+AI analyzes resume
+
+ATS score & suggestions generated
+
+User views results on dashboard
+
+User practices mock interview
+
+Performance stored and tracked
+
+🔒 Non-Functional Requirements
+
+Secure authentication
+
+Scalable architecture
+
+Modular code structure
+
+Proper error handling
+
+Maintainable and readable code
+
+🚀 Future Enhancements
+
+Voice-based interview (speech-to-text)
+
+Resume builder with templates
+
+Admin analytics panel
+
+Company-specific interview prep
+
+Cloud deployment

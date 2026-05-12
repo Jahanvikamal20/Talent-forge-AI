@@ -1,0 +1,118 @@
+You are a senior frontend + backend developer. Improve my existing project "TalentForge AI".
+
+Make the following UI and functionality improvements:
+
+---
+
+1. REMOVE PRICING SECTION
+
+* Remove or hide the pricing section from the landing page.
+* Add a banner or text:
+  "🔥 Currently free for all users — try all features for free"
+
+---
+
+2. UPDATE NAVBAR
+
+* Replace "Log In" with "Login / Signup"
+* When user clicks it:
+  → Open login/signup page
+
+---
+
+3. AUTH FLOW
+
+* If a user clicks any protected feature (like dashboard, upload resume, interview):
+  → Redirect to login/signup page if not logged in
+
+---
+
+4. REMOVE "GET STARTED FREE" BUTTON
+
+* Remove "Get Started Free" button from navbar and hero section
+* Keep only:
+  → "Start Free"
+  → "Try Live AI Interview 🎤"
+
+---
+
+5. FIX "TRY DEMO" BUTTON (VERY IMPORTANT)
+
+* Rename button to: "Try Live AI Interview 🎤"
+
+* When clicked:
+  → Redirect to /demo page
+
+---
+
+6. CREATE DEMO PAGE
+
+Create a new page: /demo
+
+This page should:
+
+* Not require login
+* Pre-select job role: "Frontend Developer"
+* Show one AI-generated interview question
+* Include:
+
+  • "Listen to Question" button (Speech Synthesis API)
+  • "Answer with Voice" button (Speech Recognition API)
+  • Option to type answer
+  • Show AI evaluation result (short format)
+
+Evaluation format:
+
+Score: X/10
+Good: short line
+Improve: short line
+
+---
+
+7. UPDATE HERO SECTION
+
+Replace headline with:
+
+"AI Resume + Voice Interview Platform"
+
+Subtext:
+
+"Analyze your resume, match it with jobs, and practice real AI voice interviews."
+
+---
+
+8. ADD FEATURE HIGHLIGHTS (IMPORTANT)
+
+Clearly show these features on landing page:
+
+🎤 Voice Mock Interview
+📄 Resume vs Job Match
+🤖 AI Resume Analyzer
+🧠 Smart Interview Feedback
+
+Each feature should have:
+
+* icon
+* short 1-line description
+
+---
+
+9. UI IMPROVEMENTS
+
+* Keep modern SaaS style
+* Improve spacing, alignment
+* Add smooth hover effects
+* Use gradient buttons
+
+---
+
+FINAL GOAL
+
+Make the website:
+
+* More clear about what it does
+* More interactive
+* Focused on demo experience
+* User-friendly for first-time visitors
+
+Everything must be functional and connected.

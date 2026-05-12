@@ -1,0 +1,124 @@
+I want you to refactor, enhance, and upgrade the application to make it look and behave like a real-world SaaS product, not a basic academic project.
+
+Focus on user experience, interactivity, animations, and realistic interview simulation.
+
+🔐 1. Login / Entry Flow (IMPORTANT CHANGE)
+
+Replace the traditional text-based login or resume input flow with a user-friendly entry experience:
+
+Remove plain text resume input fields
+
+On first entry, allow users to directly upload a PDF resume
+
+Use a clean, welcoming UI with:
+
+Card-based layout
+
+Minimal text
+
+Clear CTA buttons
+
+Add subtle animations on page load (fade-in / slide-up)
+
+The entry page should feel simple and modern, similar to real career tools.
+
+📄 2. Resume Upload (PDF-FIRST FLOW)
+
+Modify the system so that:
+
+Resume input happens only via PDF upload
+
+Use a drag-and-drop or click-to-upload component
+
+Show an animated loading state while the resume is being parsed and analyzed
+
+After upload, automatically redirect the user to the analysis result page
+
+No manual resume text entry should be required.
+
+🤖 3. Fix & Improve Mock Interview Module (CRITICAL)
+
+The mock interview module is currently not interactive and does not simulate a real interview.
+
+Refactor it to:
+
+Use a chat-based interface
+
+AI asks one question at a time (HR + technical)
+
+User responds via input field
+
+AI provides:
+
+Feedback per answer
+
+Follow-up questions
+
+Show an AI typing indicator before each response
+
+The interview flow should feel conversational and realistic, not a static list of questions.
+
+💬 4. Interactive Mock Interview UI
+
+Design the interview screen similar to a chat application:
+
+AI messages aligned to the left
+
+User messages aligned to the right
+
+Smooth message entry animations
+
+Scrollable chat container
+
+Avoid alert boxes or static text.
+The interaction must feel dynamic and continuous.
+
+🎨 5. UI / UX Design Requirements (VERY IMPORTANT)
+
+Redesign the entire frontend using:
+
+Pastel color palette (soft blues, lavender, mint, peach, off-white)
+
+Clean whitespace
+
+Rounded cards
+
+Subtle shadows
+
+Avoid harsh colors or dark themes.
+
+Use professional micro-interactions, such as:
+
+Hover effects on cards
+
+Button scale animation on click
+
+Smooth page transitions
+
+🎬 6. Animations & Interactivity
+
+Add animations using a professional animation library (e.g., Framer Motion):
+
+Page transitions
+
+Dashboard cards entering with staggered animations
+
+Animated progress bar for ATS score
+
+Smooth reveal of resume suggestions
+
+Animations should enhance clarity, not distract.
+
+📊 7. Resume Analysis Result Page
+
+After PDF upload and AI processing:
+
+Show ATS score using an animated progress indicator
+
+Display strengths and improvement suggestions in card format
+
+Highlight missing skills visually
+
+Allow user to re-upload improved resume
+
+The result page should clearly communicate value to the user.

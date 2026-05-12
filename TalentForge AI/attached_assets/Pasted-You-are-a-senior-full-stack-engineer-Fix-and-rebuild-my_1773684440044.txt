@@ -1,0 +1,262 @@
+You are a senior full-stack engineer. Fix and rebuild my project into a complete working AI SaaS platform.
+
+Project name: TalentForge AI
+Purpose: AI Resume Analyzer + AI Mock Interview Platform.
+
+TECH STACK
+Frontend: Next.js 14 + Tailwind CSS + Shadcn UI + Framer Motion
+Backend: Node.js + Express
+Database: MongoDB
+AI: OpenAI API
+
+The application must be fully functional, not just UI.
+
+---
+
+CURRENT PROBLEMS TO FIX
+
+1. Start Interview button shows:
+   "Failed to create interview"
+
+2. Interview page returns 404 error.
+
+3. Resume upload UI exists but backend processing is missing.
+
+4. AI chatbot is not implemented.
+
+5. ATS scoring is not implemented.
+
+6. Navigation links lead to missing pages.
+
+Fix all issues and implement full backend functionality.
+
+---
+
+FEATURES TO IMPLEMENT
+
+1️⃣ AUTHENTICATION
+
+Implement:
+
+Signup
+Login
+Logout
+JWT authentication
+
+Database schema for users.
+
+---
+
+2️⃣ LANDING PAGE
+
+Modern SaaS landing page with sections:
+
+Hero section
+Features
+How it Works
+Testimonials
+CTA section
+
+Hero headline:
+
+Ace Your Job Interviews with AI
+
+Subtext:
+
+Upload your resume, get ATS score and practice AI mock interviews based on your target job role.
+
+---
+
+3️⃣ DASHBOARD
+
+Dashboard must include:
+
+Cards:
+ATS Score
+Mock Interviews Completed
+Resume Improvements
+
+Buttons:
+Upload Resume
+Start Mock Interview
+
+Charts:
+Resume score history
+
+---
+
+4️⃣ RESUME UPLOAD SYSTEM
+
+Users can upload resume files.
+
+Supported formats:
+
+PDF
+DOC
+DOCX
+TXT
+
+Process:
+
+Upload file
+Extract text
+Send text to OpenAI
+Generate ATS score
+Return suggestions
+
+API route:
+
+POST /api/resume/upload
+
+---
+
+5️⃣ ATS RESUME ANALYZER
+
+Create API:
+
+POST /api/resume/analyze
+
+AI must return:
+
+ATS score out of 100
+Keyword analysis
+Missing skills
+Suggestions to improve resume.
+
+---
+
+6️⃣ MOCK INTERVIEW SYSTEM
+
+Create API:
+
+POST /api/interview/start
+
+Input:
+
+jobRole
+jobDescription
+
+Process:
+
+Generate 5 interview questions using OpenAI.
+
+Return questions.
+
+---
+
+7️⃣ INTERVIEW SESSION PAGE
+
+Create page:
+
+/interviews
+
+User flow:
+
+Select job role
+Start interview
+AI asks questions
+User answers
+AI evaluates answer
+Score displayed
+
+---
+
+8️⃣ AI ANSWER EVALUATION
+
+API:
+
+POST /api/interview/evaluate
+
+AI evaluates answer and returns:
+
+Score
+Feedback
+Correct answer suggestion
+
+---
+
+9️⃣ AI CHATBOT
+
+Add floating chatbot in bottom right.
+
+Message:
+
+Hi 👋
+How can I help you today?
+
+Chatbot can answer:
+
+Resume tips
+Interview preparation
+How to use platform.
+
+API:
+
+POST /api/chatbot
+
+---
+
+🔟 FILE STRUCTURE
+
+frontend/
+pages/
+components/
+
+backend/
+routes/
+controllers/
+models/
+
+uploads/
+
+---
+
+DATABASE MODELS
+
+User
+Resume
+InterviewSession
+
+---
+
+UI REQUIREMENTS
+
+Use:
+
+Glassmorphism cards
+Gradient buttons
+Smooth animations
+Professional SaaS style.
+
+---
+
+INTERVIEW FLOW
+
+User selects job role
+↓
+API generates questions
+↓
+Questions displayed one by one
+↓
+User answers
+↓
+AI evaluates answers
+↓
+Final score displayed.
+
+---
+
+DEPLOYMENT READY
+
+Environment variables:
+
+OPENAI_API_KEY
+MONGODB_URI
+JWT_SECRET
+
+Frontend deployable to Vercel.
+Backend deployable to Render.
+
+---
+
+The final result must be a **fully functional AI SaaS platform**, not a UI prototype.
